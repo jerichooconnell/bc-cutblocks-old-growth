@@ -1,8 +1,8 @@
 {
   "zones": {
     "CWH": {
-      "proposed_ha": 34609.4,
-      "proposed_count": 3366,
+      "proposed_ha": 34891.0,
+      "proposed_count": 3399,
       "standing_ha": 5410662.8,
       "proposed_pct_of_standing": 0.6
     },
@@ -13,8 +13,8 @@
       "proposed_pct_of_standing": 0.0
     },
     "ICH": {
-      "proposed_ha": 32069.4,
-      "proposed_count": 2200,
+      "proposed_ha": 32574.2,
+      "proposed_count": 2247,
       "standing_ha": 1764942.4,
       "proposed_pct_of_standing": 1.8
     }
@@ -36,9 +36,9 @@
       "p95": 24.0
     }
   },
-  "total_proposed_ha": 66678.8,
-  "total_proposed_count": 5566,
+  "total_proposed_ha": 67465.2,
+  "total_proposed_count": 5646,
   "total_standing_ha": 7181179.8,
   "total_proposed_pct_of_standing": 0.9,
-  "updated": "2026-11-23"
+  "updated": "2026-11-30"
 }
